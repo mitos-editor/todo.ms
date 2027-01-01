@@ -4,7 +4,7 @@ Run `:todo.list` to find `TODO`, `FIXME` and `HACK` in tracked files. Type to fi
 
 ## Install
 
-Check that `ms --health --summary` shows plugin API 0.3, then run
+Check that `ms --health --summary` shows plugin API 0.5, then run
 
 ```fish
 ms --install-plugin mitos-editor/todo.ms
